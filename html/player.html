@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now Playing</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <div class="player-container">
+    <a class="back-btn" href="index.html"><i class="fas fa-chevron-left"></i> Back</a>
+
+    <div id="player" class="player-ui">
+
+      <div class="album-art-wrapper">
+        <img id="album-art" src="default-art.jpg" alt="Album Art" class="album-art">
+      </div>
+
+      <div class="track-details">
+        <h2 id="track-title" class="track-title">Loading Track...</h2>
+        <p id="track-artist" class="track-artist">Loading Artist...</p>
+      </div>
+
+      <div class="progress-bar-container">
+        <input type="range" id="progress-bar" class="progress-bar" value="0" min="0" max="100">
+        <div class="time-labels">
+          <span id="current-time">0:00</span>
+          <span id="duration">3:30</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="prev-btn" class="control-btn"><i class="fas fa-backward"></i></button>
+        <button id="play-pause-btn" class="control-btn main-control"><i class="fas fa-play"></i></button>
+        <button id="next-btn" class="control-btn"><i class="fas fa-forward"></i></button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="../js/script-player.js"></script>
+</body>
+</html>
